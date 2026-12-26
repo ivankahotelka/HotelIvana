@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#4B000B">
+    <title>Hotel Ivana – Kúpele</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <img src="images/logo.webp" alt="Logo Hotel Ivana" class="hotel-logo">
+        <p class="subtitle">KÚPELE A RELAXÁCIA</p>
+        <p class="intro">Doprajte si chvíľu oddychu. Vyberte si služby, ktoré chcete využiť.</p>
+    </header>
+
+    <main>
+        <section class="section" aria-labelledby="main-title">
+            <p class="eyebrow">PONUKA SLUŽIEB</p>
+            <h1 id="main-title">Vyberte si služby</h1>
+            <p class="section-description">Jednoducho označte služby, o ktoré máte záujem.</p>
+
+            <h2 class="group-title">Kúpeľ a voda</h2>
+            <div class="services-grid">
+                <div class="service-card quantity-card entrance-card">
+                    <span class="service-icon" aria-hidden="true">♨</span>
+                    <span class="service-name">Vstup do kúpeľov</span>
+                    <span class="service-description">Vyberte počet osôb.</span>
+                    <span class="service-price">20 € <small>/ osoba</small></span>
+                    <div class="quantity-control">
+                        <button type="button" class="quantity-button" data-target="people" data-step="-1" aria-label="Odobrať osobu">−</button>
+                        <output id="people-count">0</output>
+                        <button type="button" class="quantity-button" data-target="people" data-step="1" aria-label="Pridať osobu">+</button>
+                    </div>
+                </div>
+
+                <label class="service-card">
+                    <input type="checkbox" class="service-check" data-price="15" data-label="Vodná para">
+                    <span class="custom-check" aria-hidden="true"></span>
+                    <span class="service-icon" aria-hidden="true">〰</span>
+                    <span class="service-name">Vodná para</span>
+                    <span class="service-description">Oddych vo vodnej pare</span>
+                    <span class="service-price">15 €</span>
+                </label>
+            </div>
+
+            <div class="water-choice">
+                <h3>Teplota vody</h3>
+                <p class="hint">Vyberte jednu možnosť.</p>
+                <div class="water-options">
+                    <label class="water-option">
+                        <input type="radio" name="water" value="3" data-label="Studená voda">
+                        <span class="radio-mark"></span>
+                        <span><strong>Studená voda</strong><small>3 €</small></span>
+                    </label>
+                    <label class="water-option">
+                        <input type="radio" name="water" value="7" data-label="Teplá voda">
+                        <span class="radio-mark"></span>
+                        <span><strong>Teplá voda</strong><small>7 €</small></span>
+                    </label>
+                    <label class="water-option">
+                        <input type="radio" name="water" value="10" data-label="Horúca voda">
+                        <span class="radio-mark"></span>
+                        <span><strong>Horúca voda</strong><small>10 €</small></span>
+                    </label>
+                </div>
+            </div>
+
+            <h2 class="group-title">Občerstvenie a doplnky</h2>
+            <div class="services-grid">
+                <label class="service-card">
+                    <input type="checkbox" class="service-check" data-price="5" data-label="Občerstvenie a nápoje">
+                    <span class="custom-check" aria-hidden="true"></span>
+                    <span class="service-icon" aria-hidden="true">☕</span>
+                    <span class="service-name">Občerstvenie</span>
+                    <span class="service-description">Nápoje sú zahrnuté v občerstvení.</span>
+                    <span class="service-price">5 € <small>/ poplatok</small></span>
+                </label>
+
+                <div class="service-card quantity-card">
+                    <span class="service-icon" aria-hidden="true">♧</span>
+                    <span class="service-name">Uteráky</span>
+                    <span class="service-description">Počet kusov si zvoľte nižšie.</span>
+                    <span class="service-price">1 € <small>/ kus</small></span>
+                    <div class="quantity-control">
+                        <button type="button" class="quantity-button" data-target="towels" data-step="-1" aria-label="Odobrať uterák">−</button>
+                        <output id="towels-count">0</output>
+                        <button type="button" class="quantity-button" data-target="towels" data-step="1" aria-label="Pridať uterák">+</button>
+                    </div>
+                </div>
+
+                <div class="service-card quantity-card">
+                    <span class="service-icon" aria-hidden="true">✿</span>
+                    <span class="service-name">Základný šampón</span>
+                    <span class="service-description">Počet kusov si zvoľte nižšie.</span>
+                    <span class="service-price">1 € <small>/ kus</small></span>
+                    <div class="quantity-control">
+                        <button type="button" class="quantity-button" data-target="basic-shampoo" data-step="-1" aria-label="Odobrať základný šampón">−</button>
+                        <output id="basic-shampoo-count">0</output>
+                        <button type="button" class="quantity-button" data-target="basic-shampoo" data-step="1" aria-label="Pridať základný šampón">+</button>
+                    </div>
+                </div>
+
+                <div class="service-card quantity-card">
+                    <span class="service-icon" aria-hidden="true">✧</span>
+                    <span class="service-name">Prémiový šampón</span>
+                    <span class="service-description">Počet kusov si zvoľte nižšie.</span>
+                    <span class="service-price">5 € <small>/ kus</small></span>
+                    <div class="quantity-control">
+                        <button type="button" class="quantity-button" data-target="premium-shampoo" data-step="-1" aria-label="Odobrať prémiový šampón">−</button>
+                        <output id="premium-shampoo-count">0</output>
+                        <button type="button" class="quantity-button" data-target="premium-shampoo" data-step="1" aria-label="Pridať prémiový šampón">+</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <aside class="summary" aria-live="polite">
+            <div>
+                <p class="eyebrow">VÁŠ VÝBER</p>
+                <h2>Prehľad a cena</h2>
+                <p id="selected-items" class="selected-items">Zatiaľ nemáte vybrané žiadne služby.</p>
+            </div>
+            <div class="total-wrap">
+                <span>Predbežná suma</span>
+                <strong id="total-price">0 €</strong>
+            </div>
+            <p class="summary-note">Ceny občerstvenia samotného nie sú zahrnuté. Poplatok za občerstvenie zahŕňa nápoje.</p>
+        </aside>
+    </main>
+
+    <footer>Hotel Ivana <span>·</span> Kúpele a relaxácia</footer>
+    <script src="script.js"></script>
+</body>
+</html>
